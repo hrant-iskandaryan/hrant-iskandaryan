@@ -8,9 +8,9 @@ I’m a final-year physics student at Yerevan State University, available for fu
 
 | Project | What to try |
 | --- | --- |
-| **[BER Shield](https://github.com/eGKEL/ber-shield)** | Submit a duplicate freight invoice, inspect the evidence and record a decision in a React and Express prototype. |
-| **[Hugging Face playground](https://github.com/eGKEL/MultiTask_HuggingFace_AI)** | Translate an English sentence into Armenian or ask a question about a passage in a Python notebook with eight Gradio tabs. |
-| **[Launchpad](https://github.com/eGKEL/testdriver-onboarding-demo)** | Walk through a browser test for a small JavaScript app. Check how task filters, progress and saved state interact. |
+| **[BER Shield](https://github.com/hrant-iskandaryan/ber-shield)** | Submit a duplicate freight invoice, inspect the evidence and record a decision in a React and Express prototype. |
+| **[Hugging Face playground](https://github.com/hrant-iskandaryan/MultiTask_HuggingFace_AI)** | Translate an English sentence into Armenian or ask a question about a passage in a Python notebook with eight Gradio tabs. |
+| **[Launchpad](https://github.com/hrant-iskandaryan/testdriver-onboarding-demo)** | Walk through a browser test for a small JavaScript app. Check how task filters, progress and saved state interact. |
 
 ## Engineering experience
 
